@@ -8,8 +8,8 @@
     "repository_owner": "dhimmel",
     "repository_owner_id": "1117703",
     "repositoryUrl": "git://github.com/dhimmel/dump-actions-context.git",
-    "run_id": "49378088601",
-    "run_number": "278",
+    "run_id": "49378089456",
+    "run_number": "280",
     "retention_days": "90",
     "run_attempt": "2",
     "artifact_cache_size_limit": "10",
@@ -28,7 +28,7 @@
     "ref_type": "tag",
     "secret_source": "Actions",
     "event": {
-      "action": "released",
+      "action": "published",
       "release": {
         "assets": [],
         "assets_url": "https://api.github.com/repos/dhimmel/dump-actions-context/releases/482211804/assets",
@@ -219,16 +219,16 @@
     "event_path": "/home/runner/work/_temp/_github_workflow/event.json",
     "action_repository": "",
     "action_ref": "",
-    "path": "/home/runner/work/_temp/_runner_file_commands/add_path_b37607a2-53b2-4fb6-a5b4-580422037f4f",
-    "env": "/home/runner/work/_temp/_runner_file_commands/set_env_b37607a2-53b2-4fb6-a5b4-580422037f4f",
-    "step_summary": "/home/runner/work/_temp/_runner_file_commands/step_summary_b37607a2-53b2-4fb6-a5b4-580422037f4f",
-    "state": "/home/runner/work/_temp/_runner_file_commands/save_state_b37607a2-53b2-4fb6-a5b4-580422037f4f",
-    "output": "/home/runner/work/_temp/_runner_file_commands/set_output_b37607a2-53b2-4fb6-a5b4-580422037f4f",
-    "artifacts": "/home/runner/work/_temp/_runner_file_commands/artifacts_b37607a2-53b2-4fb6-a5b4-580422037f4f",
-    "artifacts_list": "/home/runner/work/_temp/_runner_file_commands/artifacts_list_b37607a2-53b2-4fb6-a5b4-580422037f4f"
+    "path": "/home/runner/work/_temp/_runner_file_commands/add_path_93b8cd0b-3230-45ec-b8e6-de318481aa0e",
+    "env": "/home/runner/work/_temp/_runner_file_commands/set_env_93b8cd0b-3230-45ec-b8e6-de318481aa0e",
+    "step_summary": "/home/runner/work/_temp/_runner_file_commands/step_summary_93b8cd0b-3230-45ec-b8e6-de318481aa0e",
+    "state": "/home/runner/work/_temp/_runner_file_commands/save_state_93b8cd0b-3230-45ec-b8e6-de318481aa0e",
+    "output": "/home/runner/work/_temp/_runner_file_commands/set_output_93b8cd0b-3230-45ec-b8e6-de318481aa0e",
+    "artifacts": "/home/runner/work/_temp/_runner_file_commands/artifacts_93b8cd0b-3230-45ec-b8e6-de318481aa0e",
+    "artifacts_list": "/home/runner/work/_temp/_runner_file_commands/artifacts_list_93b8cd0b-3230-45ec-b8e6-de318481aa0e"
   },
   "job": {
-    "check_run_id": 151969368614,
+    "check_run_id": 151969828462,
     "workflow_ref": "dhimmel/dump-actions-context/.github/workflows/contexts.yaml@refs/tags/2026-12-14",
     "workflow_sha": "df8cb03de05b3ad464ea28ed1aae6c3577a4da5e",
     "workflow_repository": "dhimmel/dump-actions-context",
@@ -247,7 +247,7 @@
   "runner": {
     "os": "Linux",
     "arch": "X64",
-    "name": "GitHub Actions 1000001898",
+    "name": "GitHub Actions 1000001899",
     "environment": "github-hosted",
     "tool_cache": "/opt/hostedtoolcache",
     "temp": "/home/runner/work/_temp",
